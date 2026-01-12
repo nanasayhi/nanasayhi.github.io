@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>全国中职技能竞赛短视频制作展示环节指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/css/v4-shims.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        secondary: '#36CFC9',
+                        accent: '#722ED1',
+                        warning: '#FF7D00',
+                        success: '#52C41A',
+                        dark: '#1D2129',
+                        light: '#F2F3F5'
+                    },
+                    fontFamily: {
+                        inter: ['Inter', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+            .gradient-bg {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-inter text-gray-800">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <i class="fa fa-video-camera text-primary text-2xl mr-3"></i>
+                    <span class="text-xl font-bold text-primary">短视频制作竞赛指南</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#overview" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-primary transition-colors">概述</a>
+                    <a href="#content" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-primary transition-colors">内容解析</a>
+                    <a href="#tips" class="px-3 py-2 rounded-md text-sm font-medium text-gray-700 hover:text-primary transition-colors">备考建议</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 英雄区域 -->
+    <section class="gradient-bg text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6 text-shadow">全国中职技能竞赛</h1>
+            <h2 class="text-2xl md:text-3xl font-semibold mb-8">短视频制作展示环节完全指南</h2>
+            <p class="text-xl mb-8 max-w-3xl mx-auto opacity-90">
+                全面解析展示环节的七大技术要点，助您在竞赛中脱颖而出
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="bg-white/20 backdrop-blur-sm px-6 py-3 rounded-full">
+                    <i class="fa fa-clock-o mr-2"></i>
+                    <span>1小时展示时间</span>
+                </div>
+                <div class="bg-white/20 backdrop-blur-sm px-6 py-3 rounded-full">
+                    <i class="fa fa-star mr-2"></i>
+                    <span>20%分值占比</span>
+                </div>
+                <div class="bg-white/20 backdrop-blur-sm px-6 py-3 rounded-full">
+                    <i class="fa fa-users mr-2"></i>
+                    <span>团队协作展示</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 概述部分 -->
+    <section id="overview" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">展示环节概述</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    2024年赛事升级后新增的展示环节，占总分20%，要求选手边操作边汇报，全面展示专业技能
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-6 rounded-xl text-center card-hover">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-file-text-o text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">分镜脚本策划</h3>
+                    <p class="text-gray-600 text-sm">视频制作的蓝图设计</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-xl text-center card-hover">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-magic text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">AI生成技术</h3>
+                    <p class="text-gray-600 text-sm">智能技术的创新应用</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-green-50 to-green-100 p-6 rounded-xl text-center card-hover">
+                    <div class="w-16 h-16 bg-success rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-camera text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">视频拍摄技术</h3>
+                    <p class="text-gray-600 text-sm">专业拍摄技巧展示</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-6 rounded-xl text-center card-hover">
+                    <div class="w-16 h-16 bg-warning rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-user-circle text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">AI数字人技术</h3>
+                    <p class="text-gray-600 text-sm">虚拟形象的制作运用</p>
+                </div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8">
+                <div class="bg-gradient-to-br from-red-50 to-red-100 p-6 rounded-xl text-center card-hover">
+                    <div class="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-scissors text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">后期特效剪辑</h3>
+                    <p class="text-gray-600 text-sm">专业剪辑与特效制作</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-yellow-50 to-yellow-100 p-6 rounded-xl text-center card-hover">
+                    <div class="w-16 h-16 bg-yellow-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-paint-brush text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">二维动画制作</h3>
+                    <p class="text-gray-600 text-sm">动画设计与制作技能</p>
+                </div>
+                
+                <div class="bg-gradient-to-br from-teal-50 to-teal-100 p-6 rounded-xl text-center card-hover">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fa fa-desktop text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-2">汇报PPT讲解</h3>
+                    <p class="text-gray-600 text-sm">演示与表达能力展示</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 内容解析部分 -->
+    <section id="content" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">七大技术要点详细解析</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    深入了解每个环节的技术要求、操作方法和考核重点
+                </p>
+            </div>
+
+            <!-- 分镜脚本策划绘制 -->
+            <div class="mb-20">
+                <div class="flex items-center mb-8">
+                    <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center mr-4">
+                        <i class="fa fa-file-text-o text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900">一、分镜脚本的策划绘制</h3>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="grid lg:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-primary">什么是分镜脚本</h4>
+                            <p class="text-gray-700 mb-6">
+                                分镜脚本是视频制作的"蓝图"，用视觉化的方式展示每个镜头的内容、顺序和表现方式。它就像建筑设计图一样，指导整个制作过程。
+                            </p>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-primary">核心要素</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                                    <span><strong>镜号：</strong>镜头的序号</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                                    <span><strong>景别：</strong>远景、全景、中景、近景、特写等</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                                    <span><strong>拍摄内容：</strong>每个镜头的具体画面</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                                    <span><strong>运镜：</strong>推、拉、摇、移、跟等拍摄手法</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                                    <span><strong>时长：</strong>每个镜头的时间长度</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                                    <span><strong>文案：</strong>旁白或字幕内容</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                                    <span><strong>备注：</strong>道具、服装、设备等要求</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-primary">制作方法</h4>
+                            <div class="bg-gray-50 p-4 rounded-lg mb-6">
+                                <h5 class="font-semibold mb-2">传统手绘法：</h5>
+                                <ol class="list-decimal list-inside space-y-1 text-gray-700">
+                                    <li>新建Excel表格或使用专业分镜软件</li>
+                                    <li>按顺序填写每个镜头的详细信息</li>
+                                    <li>用简单草图或截图表达画面效果</li>
+                                    <li>添加详细的拍摄指导说明</li>
+                                </ol>
+                            </div>
+                            
+                            <div class="bg-gray-50 p-4 rounded-lg mb-6">
+                                <h5 class="font-semibold mb-2">数字分镜法：</h5>
+                                <ul class="space-y-1 text-gray-700">
+                                    <li>• 使用Storyboarder、Toon Boom等专业软件</li>
+                                    <li>• 或使用PPT、PS等工具制作</li>
+                                    <li>• 可添加参考图片或视频截图</li>
+                                </ul>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-primary">比赛考核重点</h4>
+                            <div class="grid grid-cols-2 gap-2">
+                                <div class="bg-blue-50 p-3 rounded text-center">
+                                    <span class="text-sm font-medium">脚本框架完整性</span>
+                                </div>
+                                <div class="bg-blue-50 p-3 rounded text-center">
+                                    <span class="text-sm font-medium">创意表达独特性</span>
+                                </div>
+                                <div class="bg-blue-50 p-3 rounded text-center">
+                                    <span class="text-sm font-medium">画面语言专业性</span>
+                                </div>
+                                <div class="bg-blue-50 p-3 rounded text-center">
+                                    <span class="text-sm font-medium">主题契合度</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI生成技术的应用 -->
+            <div class="mb-20">
+                <div class="flex items-center mb-8">
+                    <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mr-4">
+                        <i class="fa fa-magic text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900">二、AI生成技术的应用</h3>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="grid lg:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-accent">AI技术应用场景</h4>
+                            <div class="space-y-4 mb-6">
+                                <div class="bg-purple-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-purple-700 mb-2">AI文案生成</h5>
+                                    <p class="text-sm text-gray-700">使用DeepSeek、豆包等生成脚本和解说词</p>
+                                </div>
+                                <div class="bg-purple-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-purple-700 mb-2">AI图像生成</h5>
+                                    <p class="text-sm text-gray-700">使用Midjourney、Stable Diffusion生成素材</p>
+                                </div>
+                                <div class="bg-purple-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-purple-700 mb-2">AI视频生成</h5>
+                                    <p class="text-sm text-gray-700">使用可灵、即梦、剪映等生成视频片段</p>
+                                </div>
+                                <div class="bg-purple-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-purple-700 mb-2">AI语音合成</h5>
+                                    <p class="text-sm text-gray-700">生成解说音频和背景音乐</p>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-accent">操作流程</h4>
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <ol class="list-decimal list-inside space-y-2 text-gray-700">
+                                    <li>明确需求：确定视频主题和风格</li>
+                                    <li>生成文案：使用AI工具生成脚本内容</li>
+                                    <li>生成素材：根据文案生成相关图像和视频</li>
+                                    <li>后期处理：对AI生成内容进行优化和调整</li>
+                                </ol>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-accent">常用工具</h4>
+                            <div class="grid grid-cols-2 gap-4 mb-6">
+                                <div class="bg-gray-50 p-3 rounded text-center">
+                                    <h5 class="font-semibold text-sm mb-1">文本生成</h5>
+                                    <p class="text-xs text-gray-600">DeepSeek<br>豆包<br>ChatGPT</p>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded text-center">
+                                    <h5 class="font-semibold text-sm mb-1">图像生成</h5>
+                                    <p class="text-xs text-gray-600">Midjourney<br>Stable Diffusion<br>DALL-E</p>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded text-center">
+                                    <h5 class="font-semibold text-sm mb-1">视频生成</h5>
+                                    <p class="text-xs text-gray-600">可灵<br>即梦<br>剪映AI</p>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded text-center">
+                                    <h5 class="font-semibold text-sm mb-1">语音合成</h5>
+                                    <p class="text-xs text-gray-600">阿里云语音<br>百度语音<br>腾讯语音</p>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-accent">比赛考核重点</h4>
+                            <div class="space-y-3">
+                                <div class="flex items-center p-3 bg-purple-50 rounded">
+                                    <i class="fa fa-star text-accent mr-3"></i>
+                                    <span class="text-sm">AI工具的熟练运用能力</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-purple-50 rounded">
+                                    <i class="fa fa-star text-accent mr-3"></i>
+                                    <span class="text-sm">生成内容的质量和创意性</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-purple-50 rounded">
+                                    <i class="fa fa-star text-accent mr-3"></i>
+                                    <span class="text-sm">技术与艺术的结合程度</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-purple-50 rounded">
+                                    <i class="fa fa-star text-accent mr-3"></i>
+                                    <span class="text-sm">对AI生成结果的优化能力</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 视频拍摄技术 -->
+            <div class="mb-20">
+                <div class="flex items-center mb-8">
+                    <div class="w-12 h-12 bg-success rounded-full flex items-center justify-center mr-4">
+                        <i class="fa fa-camera text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900">三、视频拍摄技术</h3>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="grid lg:grid-cols-3 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-success">拍摄规划</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                                    <span>确定拍摄主题和风格</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                                    <span>规划拍摄场景和顺序</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                                    <span>准备必要的设备和道具</span>
+                                </li>
+                            </ul>
+                            
+                            <h4 class="text-xl font-semibold mb-4 mt-6 text-success">构图技巧</h4>
+                            <div class="space-y-3">
+                                <div class="bg-green-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">三分法构图</h5>
+                                    <p class="text-xs text-gray-600">将画面横竖三等分，主体放在交点上</p>
+                                </div>
+                                <div class="bg-green-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">对称构图</h5>
+                                    <p class="text-xs text-gray-600">利用对称元素，画面更平衡稳定</p>
+                                </div>
+                                <div class="bg-green-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">引导线构图</h5>
+                                    <p class="text-xs text-gray-600">利用线条引导观众视线</p>
+                                </div>
+                                <div class="bg-green-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">框架构图</h5>
+                                    <p class="text-xs text-gray-600">利用前景元素形成框架</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-success">运镜技巧</h4>
+                            <div class="space-y-3">
+                                <div class="bg-green-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">推镜头</h5>
+                                    <p class="text-xs text-gray-600">突出主体，营造空间感</p>
+                                </div>
+                                <div class="bg-green-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">拉镜头</h5>
+                                    <p class="text-xs text-gray-600">展现环境，交代场景</p>
+                                </div>
+                                <div class="bg-green-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">摇镜头</h5>
+                                    <p class="text-xs text-gray-600">左右或上下转动，展示全景</p>
+                                </div>
+                                <div class="bg-green-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">移镜头</h5>
+                                    <p class="text-xs text-gray-600">平行移动，跟随主体</p>
+                                </div>
+                                <div class="bg-green-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">跟镜头</h5>
+                                    <p class="text-xs text-gray-600">跟随主体运动，增强代入感</p>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 mt-6 text-success">光线运用</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start">
+                                    <i class="fa fa-sun-o text-warning mt-1 mr-2"></i>
+                                    <span><strong>自然光：</strong>选择光线柔和的时间段拍摄</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-lightbulb-o text-warning mt-1 mr-2"></i>
+                                    <span><strong>补光技巧：</strong>逆光时使用反光板或补光灯</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-adjust text-warning mt-1 mr-2"></i>
+                                    <span><strong>三点布光：</strong>主光、辅光、逆光的合理运用</span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-success">声音录制</h4>
+                            <ul class="space-y-2 text-gray-700">
+                                <li class="flex items-start">
+                                    <i class="fa fa-volume-up text-primary mt-1 mr-2"></i>
+                                    <span>保持环境安静，避免杂音干扰</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-microphone text-primary mt-1 mr-2"></i>
+                                    <span>使用外接麦克风提升音质</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fa fa-film text-primary mt-1 mr-2"></i>
+                                    <span>录制环境音作为后期素材</span>
+                                </li>
+                            </ul>
+                            
+                            <h4 class="text-xl font-semibold mb-4 mt-6 text-success">比赛考核重点</h4>
+                            <div class="space-y-3">
+                                <div class="flex items-center p-3 bg-green-50 rounded">
+                                    <i class="fa fa-trophy text-success mr-3"></i>
+                                    <span class="text-sm">拍摄技巧的熟练程度</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-green-50 rounded">
+                                    <i class="fa fa-trophy text-success mr-3"></i>
+                                    <span class="text-sm">画面构图的专业性</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-green-50 rounded">
+                                    <i class="fa fa-trophy text-success mr-3"></i>
+                                    <span class="text-sm">光线运用的合理性</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-green-50 rounded">
+                                    <i class="fa fa-trophy text-success mr-3"></i>
+                                    <span class="text-sm">声音录制的质量</span>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-6 bg-gray-50 p-4 rounded-lg">
+                                <h5 class="font-semibold mb-2">设备建议</h5>
+                                <p class="text-xs text-gray-600">
+                                    手机、相机、稳定器、补光灯、外接麦克风等
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI数字人技术的运用 -->
+            <div class="mb-20">
+                <div class="flex items-center mb-8">
+                    <div class="w-12 h-12 bg-warning rounded-full flex items-center justify-center mr-4">
+                        <i class="fa fa-user-circle text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900">四、AI数字人技术的运用</h3>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="grid lg:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-warning">AI数字人制作流程</h4>
+                            <div class="space-y-4">
+                                <div class="bg-orange-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-orange-700 mb-2">1. 素材准备</h5>
+                                    <ul class="text-sm text-gray-700 space-y-1">
+                                        <li>• 30秒左右的真人正面视频（用于形象克隆）</li>
+                                        <li>• 1-2分钟的纯语音（用于声音克隆）</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-orange-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-orange-700 mb-2">2. 形象克隆</h5>
+                                    <ul class="text-sm text-gray-700 space-y-1">
+                                        <li>• 上传视频素材</li>
+                                        <li>• 等待AI生成数字人形象</li>
+                                        <li>• 预览并调整相似度</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-orange-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-orange-700 mb-2">3. 声音克隆</h5>
+                                    <ul class="text-sm text-gray-700 space-y-1">
+                                        <li>• 上传音频素材</li>
+                                        <li>• 生成个性化声音</li>
+                                        <li>• 测试语音效果</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-orange-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-orange-700 mb-2">4. 视频合成</h5>
+                                    <ul class="text-sm text-gray-700 space-y-1">
+                                        <li>• 输入文本内容</li>
+                                        <li>• 选择数字人形象</li>
+                                        <li>• 选择合成的声音</li>
+                                        <li>• 生成最终视频</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-warning">技术要点</h4>
+                            <div class="space-y-4 mb-6">
+                                <div>
+                                    <h5 class="font-semibold mb-2 text-orange-700">形象克隆要求：</h5>
+                                    <ul class="text-sm text-gray-700 space-y-1">
+                                        <li>• 光线均匀，避免背光</li>
+                                        <li>• 面部无遮挡（不戴帽子、口罩）</li>
+                                        <li>• 自然说话或微笑</li>
+                                        <li>• 视频时长不少于25秒</li>
+                                    </ul>
+                                </div>
+                                
+                                <div>
+                                    <h5 class="font-semibold mb-2 text-orange-700">声音克隆要求：</h5>
+                                    <ul class="text-sm text-gray-700 space-y-1">
+                                        <li>• 安静环境录制</li>
+                                        <li>• 语速保持1.2倍节奏</li>
+                                        <li>• 声音清晰无喷麦</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-warning">常用工具</h4>
+                            <div class="grid grid-cols-2 gap-4 mb-6">
+                                <div class="bg-gray-50 p-3 rounded text-center">
+                                    <h5 class="font-semibold text-sm mb-1">数字人平台</h5>
+                                    <p class="text-xs text-gray-600">可灵<br>即梦<br>深言<br>小冰</p>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded text-center">
+                                    <h5 class="font-semibold text-sm mb-1">声音克隆</h5>
+                                    <p class="text-xs text-gray-600">阿里云语音<br>百度语音<br>科大讯飞</p>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-warning">比赛考核重点</h4>
+                            <div class="space-y-3">
+                                <div class="flex items-center p-3 bg-orange-50 rounded">
+                                    <i class="fa fa-cogs text-warning mr-3"></i>
+                                    <span class="text-sm">AI数字人技术的掌握程度</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-orange-50 rounded">
+                                    <i class="fa fa-cogs text-warning mr-3"></i>
+                                    <span class="text-sm">数字人形象的自然度和相似度</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-orange-50 rounded">
+                                    <i class="fa fa-cogs text-warning mr-3"></i>
+                                    <span class="text-sm">声音与口型的同步性</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-orange-50 rounded">
+                                    <i class="fa fa-cogs text-warning mr-3"></i>
+                                    <span class="text-sm">技术应用的创新性</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 后期特效处理、剪辑 -->
+            <div class="mb-20">
+                <div class="flex items-center mb-8">
+                    <div class="w-12 h-12 bg-red-500 rounded-full flex items-center justify-center mr-4">
+                        <i class="fa fa-scissors text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900">五、后期特效处理、剪辑</h3>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="grid lg:grid-cols-3 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-red-500">剪辑软件选择</h4>
+                            <div class="space-y-3">
+                                <div class="bg-red-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">手机端</h5>
+                                    <p class="text-xs text-gray-600">剪映、快影、CapCut</p>
+                                </div>
+                                <div class="bg-red-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">电脑端</h5>
+                                    <p class="text-xs text-gray-600">Premiere Pro、Final Cut Pro、剪映专业版</p>
+                                </div>
+                                <div class="bg-red-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">专业软件</h5>
+                                    <p class="text-xs text-gray-600">After Effects（特效）、DaVinci Resolve（调色）</p>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 mt-6 text-red-500">剪辑技巧</h4>
+                            <div>
+                                <h5 class="font-semibold mb-2 text-red-600">节奏把控：</h5>
+                                <ul class="text-sm text-gray-700 space-y-1">
+                                    <li>• 黄金前3秒：用冲突画面或悬念开场</li>
+                                    <li>• 与音乐同步：在鼓点位置分割视频</li>
+                                    <li>• 变速处理：突出重点内容或营造氛围</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-red-500">转场运用</h4>
+                            <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                                <li>• 叠化、模糊等自然转场</li>
+                                <li>• 避免过多花哨特效</li>
+                                <li>• 保持风格统一</li>
+                            </ul>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-red-500">画面处理</h4>
+                            <div class="space-y-3">
+                                <div class="bg-red-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">调色</h5>
+                                    <p class="text-xs text-gray-600">提升画面质感</p>
+                                </div>
+                                <div class="bg-red-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">裁剪</h5>
+                                    <p class="text-xs text-gray-600">去除黑边和多余内容</p>
+                                </div>
+                                <div class="bg-red-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">美颜</h5>
+                                    <p class="text-xs text-gray-600">让人物更加美观自然</p>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 mt-6 text-red-500">音频处理</h4>
+                            <ul class="text-sm text-gray-700 space-y-1">
+                                <li>• 音效叠加：添加环境音和重点音效</li>
+                                <li>• 音量调整：保持解说词清晰可听</li>
+                                <li>• 背景音乐：选择契合主题的音乐</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-red-500">字幕制作</h4>
+                            <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                                <li>• AI自动加字幕：识别准确率高</li>
+                                <li>• 字幕样式：与视频风格一致</li>
+                                <li>• 位置大小：不影响画面主体</li>
+                            </ul>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-red-500">比赛考核重点</h4>
+                            <div class="space-y-3">
+                                <div class="flex items-center p-3 bg-red-50 rounded">
+                                    <i class="fa fa-star text-red-500 mr-3"></i>
+                                    <span class="text-sm">剪辑技巧的熟练程度</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-red-50 rounded">
+                                    <i class="fa fa-star text-red-500 mr-3"></i>
+                                    <span class="text-sm">视频节奏的把控能力</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-red-50 rounded">
+                                    <i class="fa fa-star text-red-500 mr-3"></i>
+                                    <span class="text-sm">特效运用的合理性</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-red-50 rounded">
+                                    <i class="fa fa-star text-red-500 mr-3"></i>
+                                    <span class="text-sm">整体制作的专业性</span>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-6 bg-gray-50 p-4 rounded-lg">
+                                <h5 class="font-semibold mb-2">AI辅助功能</h5>
+                                <p class="text-xs text-gray-600">
+                                    AI自动加字幕、AI专业调色、AI画面裁剪等智能功能
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 二维动画制作 -->
+            <div class="mb-20">
+                <div class="flex items-center mb-8">
+                    <div class="w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center mr-4">
+                        <i class="fa fa-paint-brush text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900">六、二维动画制作</h3>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="grid lg:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-yellow-500">二维动画制作流程</h4>
+                            <div class="space-y-4">
+                                <div class="bg-yellow-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-yellow-700 mb-2">1. 前期准备</h5>
+                                    <ul class="text-sm text-gray-700 space-y-1">
+                                        <li>• 确定主题和剧本</li>
+                                        <li>• 设计角色和场景</li>
+                                        <li>• 制作分镜头脚本</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-yellow-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-yellow-700 mb-2">2. 原画绘制</h5>
+                                    <ul class="text-sm text-gray-700 space-y-1">
+                                        <li>• 绘制关键帧</li>
+                                        <li>• 分图层保存（身体、四肢、表情）</li>
+                                        <li>• 保持风格统一</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-yellow-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-yellow-700 mb-2">3. 动画制作</h5>
+                                    <ul class="text-sm text-gray-700 space-y-1">
+                                        <li>• 逐帧动画：手动绘制每一帧</li>
+                                        <li>• 骨骼动画：绑定关节生成动画</li>
+                                        <li>• 补间动画：设置关键帧自动过渡</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="bg-yellow-50 p-4 rounded-lg">
+                                    <h5 class="font-semibold text-yellow-700 mb-2">4. 后期合成</h5>
+                                    <ul class="text-sm text-gray-700 space-y-1">
+                                        <li>• 添加背景和特效</li>
+                                        <li>• 配音和音效合成</li>
+                                        <li>• 导出最终视频</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-yellow-500">制作方法</h4>
+                            <div class="space-y-3 mb-6">
+                                <div class="bg-gray-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">逐帧动画</h5>
+                                    <p class="text-xs text-gray-600">适合复杂动作，如角色表演</p>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">骨骼动画</h5>
+                                    <p class="text-xs text-gray-600">使用Spine、DragonBones等工具</p>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">补间动画</h5>
+                                    <p class="text-xs text-gray-600">在Animate、After Effects中制作</p>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-yellow-500">常用工具</h4>
+                            <div class="grid grid-cols-2 gap-4 mb-6">
+                                <div class="bg-gray-50 p-3 rounded text-center">
+                                    <h5 class="font-semibold text-sm mb-1">绘图工具</h5>
+                                    <p class="text-xs text-gray-600">Photoshop<br>Procreate<br>Krita</p>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded text-center">
+                                    <h5 class="font-semibold text-sm mb-1">动画软件</h5>
+                                    <p class="text-xs text-gray-600">Adobe Animate<br>Toon Boom Harmony<br>OpenToonz</p>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded text-center">
+                                    <h5 class="font-semibold text-sm mb-1">合成软件</h5>
+                                    <p class="text-xs text-gray-600">After Effects<br>Blender</p>
+                                </div>
+                                <div class="bg-gray-50 p-3 rounded text-center">
+                                    <h5 class="font-semibold text-sm mb-1">手机工具</h5>
+                                    <p class="text-xs text-gray-600">FlipaClip<br>画世界Pro</p>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-yellow-500">比赛考核重点</h4>
+                            <div class="space-y-3">
+                                <div class="flex items-center p-3 bg-yellow-50 rounded">
+                                    <i class="fa fa-trophy text-yellow-500 mr-3"></i>
+                                    <span class="text-sm">动画制作的专业技能</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-yellow-50 rounded">
+                                    <i class="fa fa-trophy text-yellow-500 mr-3"></i>
+                                    <span class="text-sm">角色动作的自然度</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-yellow-50 rounded">
+                                    <i class="fa fa-trophy text-yellow-500 mr-3"></i>
+                                    <span class="text-sm">画面风格的统一性</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-yellow-50 rounded">
+                                    <i class="fa fa-trophy text-yellow-500 mr-3"></i>
+                                    <span class="text-sm">技术应用的创新性</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 汇报PPT的准备和讲解 -->
+            <div class="mb-16">
+                <div class="flex items-center mb-8">
+                    <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mr-4">
+                        <i class="fa fa-desktop text-white text-xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900">七、汇报PPT的准备和讲解</h3>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <div class="grid lg:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-secondary">PPT内容结构</h4>
+                            <div class="space-y-3">
+                                <div class="bg-teal-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">封面页</h5>
+                                    <p class="text-xs text-gray-600">项目名称、团队信息</p>
+                                </div>
+                                <div class="bg-teal-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">目录页</h5>
+                                    <p class="text-xs text-gray-600">内容概览</p>
+                                </div>
+                                <div class="bg-teal-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">项目概述</h5>
+                                    <p class="text-xs text-gray-600">主题介绍、制作目标</p>
+                                </div>
+                                <div class="bg-teal-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">技能要点</h5>
+                                    <p class="text-xs text-gray-600">各环节技术展示</p>
+                                </div>
+                                <div class="bg-teal-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">主要成果</h5>
+                                    <p class="text-xs text-gray-600">作品展示和亮点</p>
+                                </div>
+                                <div class="bg-teal-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">项目创新</h5>
+                                    <p class="text-xs text-gray-600">技术创新和特色</p>
+                                </div>
+                                <div class="bg-teal-50 p-3 rounded">
+                                    <h5 class="font-semibold text-sm">总结展望</h5>
+                                    <p class="text-xs text-gray-600">经验总结和未来计划</p>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 mt-6 text-secondary">时间分配</h4>
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <ul class="text-sm text-gray-700 space-y-1">
+                                    <li>• <strong>总体思路：</strong>3-5分钟（理清脉络）</li>
+                                    <li>• <strong>技能要点：</strong>40分钟左右（详细阐释）</li>
+                                    <li>• <strong>主要成果：</strong>3分钟（突出亮点）</li>
+                                    <li>• <strong>项目创新：</strong>3分钟（展现特色）</li>
+                                    <li>• <strong>总结展望：</strong>不超过1分钟（简洁收尾）</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-xl font-semibold mb-4 text-secondary">讲解技巧</h4>
+                            <div class="space-y-3 mb-6">
+                                <div class="flex items-start p-3 bg-teal-50 rounded">
+                                    <i class="fa fa-check-circle text-secondary mt-1 mr-2"></i>
+                                    <div>
+                                        <h5 class="font-semibold text-sm">逻辑清晰</h5>
+                                        <p class="text-xs text-gray-600">先讲功能再讲技能，让裁判明白要干什么</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start p-3 bg-teal-50 rounded">
+                                    <i class="fa fa-check-circle text-secondary mt-1 mr-2"></i>
+                                    <div>
+                                        <h5 class="font-semibold text-sm">重点突出</h5>
+                                        <p class="text-xs text-gray-600">突出核心技术和创新点</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start p-3 bg-teal-50 rounded">
+                                    <i class="fa fa-check-circle text-secondary mt-1 mr-2"></i>
+                                    <div>
+                                        <h5 class="font-semibold text-sm">表达准确</h5>
+                                        <p class="text-xs text-gray-600">语言规范，吐字清晰</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start p-3 bg-teal-50 rounded">
+                                    <i class="fa fa-check-circle text-secondary mt-1 mr-2"></i>
+                                    <div>
+                                        <h5 class="font-semibold text-sm">团队协作</h5>
+                                        <p class="text-xs text-gray-600">分工明确，互相配合</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-secondary">PPT设计要求</h4>
+                            <div class="space-y-2 mb-6">
+                                <div class="flex items-center">
+                                    <i class="fa fa-eye text-secondary mr-2"></i>
+                                    <span class="text-sm">视觉效果：简洁美观，风格统一</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fa fa-file-text-o text-secondary mr-2"></i>
+                                    <span class="text-sm">内容适量：避免信息过载</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fa fa-picture-o text-secondary mr-2"></i>
+                                    <span class="text-sm">图文并茂：用图表和图像辅助说明</span>
+                                </div>
+                                <div class="flex items-center">
+                                    <i class="fa fa-film text-secondary mr-2"></i>
+                                    <span class="text-sm">动画适度：避免过多花哨动画</span>
+                                </div>
+                            </div>
+                            
+                            <h4 class="text-xl font-semibold mb-4 text-secondary">比赛考核重点</h4>
+                            <div class="space-y-3">
+                                <div class="flex items-center p-3 bg-teal-50 rounded">
+                                    <i class="fa fa-star text-secondary mr-3"></i>
+                                    <span class="text-sm">PPT制作的专业水平</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-teal-50 rounded">
+                                    <i class="fa fa-star text-secondary mr-3"></i>
+                                    <span class="text-sm">讲解表达的清晰程度</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-teal-50 rounded">
+                                    <i class="fa fa-star text-secondary mr-3"></i>
+                                    <span class="text-sm">时间控制的准确性</span>
+                                </div>
+                                <div class="flex items-center p-3 bg-teal-50 rounded">
+                                    <i class="fa fa-star text-secondary mr-3"></i>
+                                    <span class="text-sm">团队协作的默契度</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 备考建议部分 -->
+    <section id="tips" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">备考建议</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    系统的备考策略和实用建议，助您在竞赛中取得优异成绩
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- 赛前准备 -->
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa fa-graduation-cap text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-6 text-primary">赛前准备</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                            <span class="text-sm">熟练掌握各环节的技术要点</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                            <span class="text-sm">多进行模拟训练，提高熟练度</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                            <span class="text-sm">准备详细的讲解稿和PPT</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                            <span class="text-sm">进行团队配合训练</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                            <span class="text-sm">熟悉比赛规则和评分标准</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 比赛策略 -->
+                <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-8">
+                    <div class="w-16 h-16 bg-success rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa fa-bullseye text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-6 text-success">比赛策略</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                            <span class="text-sm">合理分配时间，重点突出</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                            <span class="text-sm">技术展示与创意表达并重</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                            <span class="text-sm">注重团队协作，互相补台</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                            <span class="text-sm">保持良好的精神状态</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-primary mt-1 mr-2"></i>
+                            <span class="text-sm">突出技术创新和应用价值</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- 注意事项 -->
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-8">
+                    <div class="w-16 h-16 bg-warning rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fa fa-exclamation-triangle text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-center mb-6 text-warning">注意事项</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                            <span class="text-sm">严格遵守比赛规则和时间要求</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                            <span class="text-sm">注意保密原则，不泄露敏感信息</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                            <span class="text-sm">保持专业的职业素养</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                            <span class="text-sm">遇到问题及时向裁判求助</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa fa-check-circle text-success mt-1 mr-2"></i>
+                            <span class="text-sm">保持冷静，灵活应对突发情况</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <div class="flex items-center justify-center mb-4">
+                    <i class="fa fa-video-camera text-primary text-2xl mr-3"></i>
+                    <span class="text-xl font-bold">全国中职技能竞赛短视频制作展示环节指南</span>
+                </div>
+                <p class="text-gray-400 mb-6">
+                    祝各位参赛选手取得优异成绩，展现专业技能，实现技能成才、技能报国的目标！
+                </p>
+                <div class="flex justify-center space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa fa-question-circle text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa fa-book text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fa fa-envelope text-xl"></i>
+                    </a>
+                </div>
+                <p class="text-gray-500 text-sm mt-8">
+                    © 2025 全国职业院校技能大赛组委会. 版权所有.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // 导航栏滚动效果
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-white/95', 'backdrop-blur-sm');
+                nav.classList.remove('bg-white');
+            } else {
+                nav.classList.remove('bg-white/95', 'backdrop-blur-sm');
+                nav.classList.add('bg-white');
+            }
+        });
+
+        // 卡片悬停效果
+        const cards = document.querySelectorAll('.card-hover');
+        cards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-5px)';
+                this.style.boxShadow = '0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = '0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06)';
+            });
+        });
+
+        // 页面加载动画
+        window.addEventListener('load', function() {
+            document.body.classList.add('loaded');
+        });
+    </script>
+</body>
+</html>
